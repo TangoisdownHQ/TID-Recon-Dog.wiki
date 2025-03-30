@@ -34,6 +34,7 @@ cd TID-Recon-Dog
 npm install
 npx tsc
 node dist/index.js
+
 💡 Use PowerShell or Git Bash to run commands.
 
 🐳 3. Installing via Docker
@@ -50,6 +51,7 @@ docker-compose up -d --build
 bash
 Copy
 docker logs -f tid-recon-dog
+
 ☁️ 4. Deploying on Kubernetes Cluster
 🧱 Requirements:
 Kubernetes cluster (Minikube, EKS, GKE, etc.)
@@ -80,15 +82,17 @@ spec:
         image: your-docker-repo/tid-recon-dog
         ports:
         - containerPort: 3000
+
+
 💡 You can expose this using a LoadBalancer or Ingress for public interaction.
+
 
 🌐 5. Integration in Web Apps / Web Servers
 🧠 Purpose:
 Simulate decoy APIs/endpoints to detect scans, tampering, injections.
 
 🔌 Example: Express Middleware
-ts
-Copy
+
 import { respondToIntrusion } from './ai_agents/aiResponder';
 app.use(async (req, res, next) => {
   const response = await respondToIntrusion("WEB", req.ip, req.originalUrl);
@@ -100,8 +104,6 @@ app.use(async (req, res, next) => {
 ⚙️ 6. Configuration
 Modify src/config/config.ts:
 
-ts
-Copy
 export const config = {
   services: {
     http: { port: 3000, host: "0.0.0.0" },
@@ -115,6 +117,7 @@ export const config = {
     apiKey: "not-needed",
   },
 };
+
 📁 Use .env for secrets, keys, model paths if needed.
 
 🧪 7. Verify Setup
@@ -123,7 +126,8 @@ Copy
 curl http://localhost:3000
 ssh test@localhost -p 2222
 ftp localhost 2121
-psql -h localhost -p 5432 -U fake_user
+psql -h localhost -p 5432 -U rootadmin_user
+
 🧠 AI Models
 Mistral
 
@@ -132,5 +136,6 @@ TinyLlama
 GPT4All
 
 LM Studio / Ollama / OllamaHub
+
 
 Compatible with OpenAI-like endpoints
