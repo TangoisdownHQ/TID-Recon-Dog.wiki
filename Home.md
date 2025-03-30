@@ -18,6 +18,7 @@ cd TID-Recon-Dog
 npm install
 npx tsc
 node dist/index.js
+
 🪟 2. Installing on Windows
 🛠️ Prerequisites:
 Node.js
@@ -44,12 +45,9 @@ Docker
 Docker Compose
 
 📦 Setup:
-bash
-Copy
 docker-compose up -d --build
+
 🪪 View logs:
-bash
-Copy
 docker logs -f tid-recon-dog
 
 ☁️ 4. Deploying on Kubernetes Cluster
@@ -87,19 +85,20 @@ spec:
 💡 You can expose this using a LoadBalancer or Ingress for public interaction.
 
 
-🌐 5. Integration in Web Apps / Web Servers
+🌐 5. Integration in Web Apps / Web Servers ...
 🧠 Purpose:
-Simulate decoy APIs/endpoints to detect scans, tampering, injections.
+Simulate decoy APIs/endpoints to detect scans, tampering, injections in;
+APIs, web servers, and even security layers like WAFs, proxies, and gateways.
 
-🔌 Example: Express Middleware
 
-import { respondToIntrusion } from './ai_agents/aiResponder';
-app.use(async (req, res, next) => {
-  const response = await respondToIntrusion("WEB", req.ip, req.originalUrl);
-  console.log(response); // or send to client/log
-  next();
-});
-🔧 Add this middleware to any existing Node.js app to add deception logic.
+
+
+[ S E C T I O N  Incomplete]
+
+
+
+
+
 
 ⚙️ 6. Configuration
 Modify src/config/config.ts:
