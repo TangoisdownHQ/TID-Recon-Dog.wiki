@@ -1,5 +1,6 @@
-Welcome to the TID-Recon-Dog wiki!
+# Welcome to the TID-Recon-Dog wiki!
 
+```
 🧠 TID-Recon-Dog Installation & Integration Wiki
 🖥️ 1. Installing on Linux
 🧱 Prerequisites:
